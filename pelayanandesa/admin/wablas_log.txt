@@ -1,0 +1,2 @@
+2025-09-19 04:44:02 | To: 6282219598542 | Pesan: Surat anda sudah selesai diproses. Silakan ambil ke kantor desa. | Response:  | Error: Could not resolve host: console.wablas.com
+2025-09-19 04:44:09 | To: 6282219598542 | Pesan: Surat anda sudah selesai diproses. Silakan ambil ke kantor desa. | Response:  | Error: Could not resolve host: console.wablas.com
